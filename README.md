@@ -105,16 +105,6 @@ pytest -v
 
 ---
 
-## 2-Minute Demo Walkthrough
-
-1. Launch `streamlit run main.py` — the flagship scenario (*"Prevent sales orders from being approved when requested quantities exceed available inventory."*) loads automatically.
-2. Inspect the **Retrieved ERP Context** panel: `INV-POL-014`, `OTC-BO-005`, `INC-HIST-412`, `OTC-WF-021`, `WH-ALLOC-008`, and `DEV-STD-003` surface at the top, while off-domain Finance/Procurement docs are filtered out.
-3. Review the **Generated Implementation Brief**: architectural placement in `OrderApprovalService`, atomic `ATP_POOL` locking, `MTO`/`SERVICE` filtering, `ZCFG_FEATURE_FLAGS` shadow mode, and Given/When/Then acceptance criteria.
-4. Check the **Missing Context & Clarification Panel**: surfaces unresolved blockers (`Net_ATP` vs. physical stock, `HOLD_INVENTORY` vs. hard reject, `ZRE` rush order scope).
-5. Verify the **Risk & Human Approval Panel**: links directly to historical P1/P2 incidents, provides interactive sign-off gates, and exports the full brief as Markdown.
-
----
-
 ## Project Structure
 
 ```text
